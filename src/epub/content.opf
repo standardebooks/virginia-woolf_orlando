@@ -107,8 +107,8 @@
 		<meta property="role" refines="#producer-1" scheme="marc:relators">cov</meta>
 		<meta property="role" refines="#producer-1" scheme="marc:relators">mrk</meta>
 		<meta property="role" refines="#producer-1" scheme="marc:relators">pfr</meta>
-		<dc:contributor id="producer-2">LA Vermeer</dc:contributor>
-		<meta property="file-as" refines="#producer-2">Vermeer, LA</meta>
+		<dc:contributor id="producer-2">L. A. Vermeer</dc:contributor>
+		<meta property="file-as" refines="#producer-2">Vermeer, L. A.</meta>
 		<link href="https://readingwithapencil.com/" refines="#producer-2" rel="schema:url"/>
 		<meta property="role" refines="#producer-2" scheme="marc:relators">bkp</meta>
 		<meta property="role" refines="#producer-2" scheme="marc:relators">blw</meta>
